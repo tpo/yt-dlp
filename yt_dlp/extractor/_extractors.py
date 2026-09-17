@@ -1818,6 +1818,7 @@ from .spwn import (
     SPWNIE,
     SPWNCrewIE,
 )
+from .srf import SRFIE
 from .srgssr import (
     SRGSSRIE,
     SRGSSRPlayIE,
